@@ -1,1 +1,1 @@
-Welcome to the tips wiki!
+Welcome to the Getsitecontrol tips & tricks!
